@@ -142,10 +142,10 @@ Las fichas basadas en OWASP Testing Guide v4.0 (2014) son adaptaciones académic
 
 ## Equipo de desarrollo
 
-- Darvis Trillos Ariza
-- Leonardo Fabio Fandiño
-- Brayan Stiven Caballero
-- Sneyder Josue Jaimes
+- TRILLOS ARIZA, DARVIS
+- JAIMES, SNEYDER JOSUE
+- FANDIÑO CHARRIS, LEONARDO FABIO
+- CABALLERO, BRAYAN STIVEN
 
 **Institución:** Corporación Universitaria Empresarial de Salamanca (UniSalamanca)  
 **Programa:** Ingeniería de Sistemas de Información  
