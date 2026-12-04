@@ -6,6 +6,10 @@
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white) ![Web](https://img.shields.io/badge/Web-2563EB) ![Version](https://img.shields.io/badge/versión-2.0-blue)
 
+[![Descargar APK](https://img.shields.io/badge/Descargar_APK-Android-2E7D32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Lfandino98/audit_secure/raw/main/audit_secure.apk)
+
+Descarga directa del instalador para Android (.apk).
+
 49 fichas de consulta · 45 palabras clave · 120 controles · 6 etapas
 
 </div>
@@ -142,10 +146,12 @@ Las fichas basadas en OWASP Testing Guide v4.0 (2014) son adaptaciones académic
 
 ## Equipo de desarrollo
 
-- TRILLOS ARIZA, DARVIS
-- JAIMES, SNEYDER JOSUE
-- FANDIÑO CHARRIS, LEONARDO FABIO
 - CABALLERO, BRAYAN STIVEN
+- FANDIÑO CHARRIS, LEONARDO FABIO
+- JAIMES, SNEYDER JOSUE
+- TRILLOS ARIZA, DARVIS
+
+
 
 **Institución:** Corporación Universitaria Empresarial de Salamanca (UniSalamanca)  
 **Programa:** Ingeniería de Sistemas de Información  
