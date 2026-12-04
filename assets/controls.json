@@ -1,0 +1,737 @@
+[
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHN-001",
+    "title": "Credenciales cifradas",
+    "objective": "Proteger credenciales durante el transporte",
+    "evidence": [
+      "Configuración TLS",
+      "Captura de tráfico de prueba"
+    ],
+    "test": "Inspeccionar el canal de autenticación",
+    "risk": "Interceptación de contraseñas",
+    "tags": "cifrado datos sensibles",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHN-001",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHN-002",
+    "title": "Credenciales por defecto",
+    "objective": "Eliminar credenciales iniciales inseguras",
+    "evidence": [
+      "Inventario de cuentas",
+      "Registro de cambio inicial"
+    ],
+    "test": "Revisar configuración y cuentas de prueba",
+    "risk": "Acceso no autorizado",
+    "tags": "contraseñas autenticación",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHN-002",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHN-003",
+    "title": "Limitación de intentos",
+    "objective": "Reducir intentos repetidos de autenticación",
+    "evidence": [
+      "Política de bloqueo",
+      "Logs de intentos"
+    ],
+    "test": "Verificar límites con cuentas de prueba",
+    "risk": "Fuerza bruta",
+    "tags": "autenticación contraseñas",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHN-003",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHN-007",
+    "title": "Política de contraseñas",
+    "objective": "Garantizar credenciales resistentes a adivinación",
+    "evidence": [
+      "Política vigente",
+      "Configuración de identidad"
+    ],
+    "test": "Comparar parámetros con política aprobada",
+    "risk": "Suplantación",
+    "tags": "contraseñas autenticación",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHN-007",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHN-009",
+    "title": "Restablecimiento de contraseña",
+    "objective": "Proteger la recuperación de cuentas",
+    "evidence": [
+      "Flujo de recuperación",
+      "Registros de tokens"
+    ],
+    "test": "Revisar expiración y uso único de tokens de prueba",
+    "risk": "Toma de cuentas",
+    "tags": "contraseñas autenticación",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHN-009",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHZ-002",
+    "title": "Autorización de recursos",
+    "objective": "Aplicar permisos en el servidor",
+    "evidence": [
+      "Matriz de roles",
+      "Reglas de acceso"
+    ],
+    "test": "Comparar accesos de cuentas de prueba con la matriz",
+    "risk": "Exposición de recursos",
+    "tags": "autorización control de acceso API",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHZ-002",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHZ-003",
+    "title": "Escalamiento de privilegios",
+    "objective": "Impedir cambios de privilegios no autorizados",
+    "evidence": [
+      "Roles",
+      "Registros de cambios"
+    ],
+    "test": "Verificar separación de permisos con cuentas de prueba",
+    "risk": "Control indebido de funciones",
+    "tags": "autorización control de acceso",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHZ-003",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-AUTHZ-004",
+    "title": "Referencias directas a objetos",
+    "objective": "Validar propiedad y permisos sobre objetos",
+    "evidence": [
+      "Reglas de acceso",
+      "Pruebas de API"
+    ],
+    "test": "Revisar controles de propiedad con objetos de prueba",
+    "risk": "Fuga de datos entre usuarios",
+    "tags": "API autorización",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-AUTHZ-004",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-SESS-002",
+    "title": "Atributos de cookies",
+    "objective": "Proteger identificadores de sesión",
+    "evidence": [
+      "Cabeceras HTTP",
+      "Configuración de cookies"
+    ],
+    "test": "Inspeccionar atributos Secure y HttpOnly",
+    "risk": "Robo de sesión",
+    "tags": "sesiones autenticación",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-SESS-002",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-SESS-003",
+    "title": "Fijación de sesión",
+    "objective": "Renovar identificadores al autenticar",
+    "evidence": [
+      "Diseño de sesiones",
+      "Registros de prueba"
+    ],
+    "test": "Comparar identificadores antes y después del acceso",
+    "risk": "Secuestro de sesión",
+    "tags": "sesiones",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-SESS-003",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-SESS-005",
+    "title": "Protección CSRF",
+    "objective": "Evitar solicitudes involuntarias autenticadas",
+    "evidence": [
+      "Configuración CSRF",
+      "Pruebas de formularios"
+    ],
+    "test": "Revisar protección de operaciones sensibles",
+    "risk": "Operaciones no consentidas",
+    "tags": "CSRF sesiones",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-SESS-005",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-SESS-006",
+    "title": "Cierre de sesión",
+    "objective": "Invalidar sesiones al salir",
+    "evidence": [
+      "Flujo de logout",
+      "Pruebas de invalidación"
+    ],
+    "test": "Comprobar invalidación de sesión de prueba",
+    "risk": "Reutilización de sesión",
+    "tags": "sesiones JWT",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-SESS-006",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-SESS-007",
+    "title": "Caducidad de sesión",
+    "objective": "Limitar duración de sesiones",
+    "evidence": [
+      "Política de expiración",
+      "Configuración"
+    ],
+    "test": "Medir caducidad de una sesión de prueba",
+    "risk": "Uso de sesiones abandonadas",
+    "tags": "sesiones JWT",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-SESS-007",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-INPVAL-001",
+    "title": "XSS reflejado",
+    "objective": "Evitar ejecución de entradas no confiables",
+    "evidence": [
+      "Plantillas",
+      "Pruebas de codificación"
+    ],
+    "test": "Inspeccionar codificación contextual de salida",
+    "risk": "Ejecución de scripts en navegador",
+    "tags": "XSS validación de entradas SAST DAST",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-INPVAL-001",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-INPVAL-002",
+    "title": "XSS almacenado",
+    "objective": "Evitar persistencia de contenido ejecutable",
+    "evidence": [
+      "Código de renderizado",
+      "Pruebas de contenido"
+    ],
+    "test": "Revisar tratamiento de datos almacenados",
+    "risk": "Compromiso de usuarios",
+    "tags": "XSS validación de entradas",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-INPVAL-002",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-INPVAL-005",
+    "title": "Inyección SQL",
+    "objective": "Separar datos de instrucciones SQL",
+    "evidence": [
+      "Consultas parametrizadas",
+      "Resultados SAST"
+    ],
+    "test": "Inspeccionar acceso a datos y pruebas autorizadas",
+    "risk": "Lectura o alteración indebida de datos",
+    "tags": "inyección SQL código seguro SAST DAST",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-INPVAL-005",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-INPVAL-008",
+    "title": "Inyección XML",
+    "objective": "Procesar XML de forma segura",
+    "evidence": [
+      "Configuración del parser",
+      "Casos de prueba"
+    ],
+    "test": "Revisar opciones del analizador y validación",
+    "risk": "Manipulación de datos XML",
+    "tags": "validación de entradas",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-INPVAL-008",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-INPVAL-013",
+    "title": "Inyección de comandos",
+    "objective": "Evitar que entradas controlen comandos del sistema",
+    "evidence": [
+      "Código de ejecución",
+      "Pruebas unitarias"
+    ],
+    "test": "Inspeccionar llamadas al sistema y argumentos",
+    "risk": "Ejecución no autorizada",
+    "tags": "código seguro validación de entradas",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-INPVAL-013",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-ERR-001",
+    "title": "Mensajes de error",
+    "objective": "Evitar exposición de detalles internos",
+    "evidence": [
+      "Respuestas de error",
+      "Configuración de logs"
+    ],
+    "test": "Revisar errores controlados de prueba",
+    "risk": "Divulgación de información",
+    "tags": "registro de eventos datos sensibles",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-ERR-001",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-ERR-002",
+    "title": "Trazas de pila",
+    "objective": "Restringir detalles de depuración",
+    "evidence": [
+      "Configuración de producción",
+      "Ejemplos de error"
+    ],
+    "test": "Inspeccionar respuestas y registros internos",
+    "risk": "Exposición de arquitectura",
+    "tags": "registro de eventos",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-ERR-002",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CRYPST-001",
+    "title": "Seguridad TLS",
+    "objective": "Proteger comunicaciones mediante TLS adecuado",
+    "evidence": [
+      "Configuración TLS",
+      "Certificados"
+    ],
+    "test": "Revisar protocolos y cifrados contra política vigente",
+    "risk": "Interceptación de tráfico",
+    "tags": "cifrado configuración segura",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CRYPST-001",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CRYPST-003",
+    "title": "Datos sensibles en tránsito",
+    "objective": "Evitar transmisión sin protección",
+    "evidence": [
+      "Diagrama de flujos",
+      "Configuración de transporte"
+    ],
+    "test": "Inspeccionar canales que transportan datos sensibles",
+    "risk": "Divulgación de información",
+    "tags": "cifrado datos sensibles",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CRYPST-003",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CONFIG-002",
+    "title": "Configuración de plataforma",
+    "objective": "Reducir exposición de servicios y componentes",
+    "evidence": [
+      "Configuración base",
+      "Inventario de versiones"
+    ],
+    "test": "Comparar configuración con línea base aprobada",
+    "risk": "Exposición de servicios inseguros",
+    "tags": "configuración segura dependencias SCA",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CONFIG-002",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CONFIG-004",
+    "title": "Archivos de respaldo expuestos",
+    "objective": "Restringir acceso a copias y archivos obsoletos",
+    "evidence": [
+      "Inventario de respaldos",
+      "Permisos"
+    ],
+    "test": "Inspeccionar ubicación y acceso a respaldos",
+    "risk": "Fuga de código o secretos",
+    "tags": "gestión de secretos datos sensibles",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CONFIG-004",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CONFIG-007",
+    "title": "HSTS",
+    "objective": "Reducir conexiones HTTP inseguras",
+    "evidence": [
+      "Cabeceras HTTPS",
+      "Configuración web"
+    ],
+    "test": "Inspeccionar política HSTS",
+    "risk": "Degradación de transporte",
+    "tags": "cifrado configuración segura",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CONFIG-007",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-IDENT-001",
+    "title": "Definición de roles",
+    "objective": "Asignar responsabilidades y permisos adecuados",
+    "evidence": [
+      "Matriz de roles",
+      "Perfiles"
+    ],
+    "test": "Comparar permisos con funciones autorizadas",
+    "risk": "Privilegios excesivos",
+    "tags": "autorización control de acceso",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-IDENT-001",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-IDENT-003",
+    "title": "Aprovisionamiento de cuentas",
+    "objective": "Controlar altas y bajas de usuarios",
+    "evidence": [
+      "Solicitudes aprobadas",
+      "Inventario de cuentas"
+    ],
+    "test": "Muestrear altas y bajas contra autorizaciones",
+    "risk": "Cuentas huérfanas",
+    "tags": "autenticación trazabilidad",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-IDENT-003",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-INFO-010",
+    "title": "Arquitectura de aplicaciones",
+    "objective": "Identificar componentes y límites de confianza",
+    "evidence": [
+      "Diagramas",
+      "Inventario de interfaces"
+    ],
+    "test": "Contrastar arquitectura documentada con despliegue",
+    "risk": "Superficies de riesgo desconocidas",
+    "tags": "diseño seguro modelado de amenazas API",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-INFO-010",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-BUSLOGIC-001",
+    "title": "Validación de reglas de negocio",
+    "objective": "Garantizar datos coherentes con reglas aprobadas",
+    "evidence": [
+      "Reglas de negocio",
+      "Casos de prueba"
+    ],
+    "test": "Reejecutar casos válidos e inválidos autorizados",
+    "risk": "Fraude o inconsistencias",
+    "tags": "validación integridad",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-BUSLOGIC-001",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-BUSLOGIC-003",
+    "title": "Integridad de datos",
+    "objective": "Prevenir alteraciones indebidas de información",
+    "evidence": [
+      "Reglas de integridad",
+      "Logs"
+    ],
+    "test": "Contrastar cambios con reglas aprobadas",
+    "risk": "Corrupción de información",
+    "tags": "integridad",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-BUSLOGIC-003",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-BUSLOGIC-008",
+    "title": "Tipos de archivos permitidos",
+    "objective": "Restringir archivos cargados a tipos autorizados",
+    "evidence": [
+      "Política de carga",
+      "Validaciones"
+    ],
+    "test": "Revisar pruebas con archivos benignos de distintos tipos",
+    "risk": "Carga de contenido inseguro",
+    "tags": "validación de entradas",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-BUSLOGIC-008",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CLIENT-007",
+    "title": "CORS",
+    "objective": "Limitar orígenes autorizados",
+    "evidence": [
+      "Configuración CORS",
+      "Inventario de orígenes"
+    ],
+    "test": "Comparar orígenes permitidos con necesidades aprobadas",
+    "risk": "Lectura indebida entre orígenes",
+    "tags": "API configuración segura",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CLIENT-007",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CLIENT-009",
+    "title": "Clickjacking",
+    "objective": "Evitar incrustación no autorizada de interfaces",
+    "evidence": [
+      "Cabeceras CSP",
+      "Configuración web"
+    ],
+    "test": "Inspeccionar restricciones de marcos",
+    "risk": "Acciones involuntarias",
+    "tags": "configuración segura",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CLIENT-009",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "OTG-CLIENT-012",
+    "title": "Almacenamiento local",
+    "objective": "Evitar persistencia innecesaria de datos sensibles",
+    "evidence": [
+      "Diseño de almacenamiento",
+      "Inventario de datos"
+    ],
+    "test": "Inspeccionar almacenamiento de una sesión de prueba",
+    "risk": "Exposición local de información",
+    "tags": "datos sensibles JWT",
+    "source": "OWASP Testing Guide v4.0 (2014), capítulo 4, OTG-CLIENT-012",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "Guía v4 · SDLC",
+    "title": "Seguridad durante el desarrollo",
+    "objective": "Integrar revisiones de seguridad en cada fase",
+    "evidence": [
+      "Plan SDLC",
+      "Registros de revisión"
+    ],
+    "test": "Muestrear entregables por fase",
+    "risk": "Detección tardía de defectos",
+    "tags": "SDLC DevSecOps desarrollo seguro",
+    "source": "OWASP Testing Guide v4.0, capítulo 2 (identificador temático interno, no OTG)",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "Guía v4 · THREAT",
+    "title": "Modelado de amenazas",
+    "objective": "Identificar amenazas antes de implementar",
+    "evidence": [
+      "Modelo de amenazas",
+      "Diagramas"
+    ],
+    "test": "Revisar cobertura de activos y mitigaciones",
+    "risk": "Diseño vulnerable",
+    "tags": "modelado de amenazas diseño seguro gestión de riesgos",
+    "source": "OWASP Testing Guide v4.0, capítulo 2 (identificador temático interno, no OTG)",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "Guía v4 · CODE",
+    "title": "Revisión de código",
+    "objective": "Detectar defectos antes de liberar software",
+    "evidence": [
+      "Pull requests",
+      "Resultados de revisión"
+    ],
+    "test": "Muestrear revisiones y correcciones",
+    "risk": "Vulnerabilidades en producción",
+    "tags": "revisión de código SAST código seguro",
+    "source": "OWASP Testing Guide v4.0, capítulo 2 (identificador temático interno, no OTG)",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "OWASP",
+    "id": "Guía v4 · METRICS",
+    "title": "Métricas de seguridad",
+    "objective": "Medir tendencias de defectos y correcciones",
+    "evidence": [
+      "Indicadores",
+      "Historial de hallazgos"
+    ],
+    "test": "Recalcular indicadores de una muestra",
+    "risk": "Riesgos sin seguimiento",
+    "tags": "métricas mejora continua vulnerabilidades",
+    "source": "OWASP Testing Guide v4.0, capítulo 2 (identificador temático interno, no OTG)",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "framework": "ISO/IEC 27034",
+    "id": "ISO/IEC 27034-1",
+    "title": "Conceptos de seguridad de aplicaciones",
+    "objective": "Definir el alcance y contexto de seguridad",
+    "evidence": [
+      "Inventario de aplicaciones",
+      "Criterios de seguridad"
+    ],
+    "test": "Revisar alcance y responsabilidades",
+    "risk": "Controles inconsistentes",
+    "tags": "diseño seguro requisitos documentación",
+    "source": "Serie ISO/IEC 27034, referencia a la parte; síntesis orientativa, cláusula no verificada",
+    "url": "https://www.iso.org/"
+  },
+  {
+    "framework": "ISO/IEC 27034",
+    "id": "ISO/IEC 27034-2",
+    "title": "Marco normativo organizacional ONF",
+    "objective": "Establecer criterios comunes de seguridad",
+    "evidence": [
+      "Políticas",
+      "Catálogo de controles"
+    ],
+    "test": "Contrastar proyectos con políticas internas",
+    "risk": "Aplicación desigual de controles",
+    "tags": "ONF gestión de riesgos",
+    "source": "Serie ISO/IEC 27034, referencia a la parte; síntesis orientativa, cláusula no verificada",
+    "url": "https://www.iso.org/"
+  },
+  {
+    "framework": "ISO/IEC 27034",
+    "id": "ISO/IEC 27034-3",
+    "title": "Proceso de gestión de seguridad ASMP",
+    "objective": "Gestionar seguridad durante el ciclo de vida",
+    "evidence": [
+      "Plan de seguridad",
+      "Evaluación de riesgos"
+    ],
+    "test": "Muestrear actividades de seguridad por fase",
+    "risk": "Riesgos sin tratamiento",
+    "tags": "ASMP SDLC DevSecOps",
+    "source": "Serie ISO/IEC 27034, referencia a la parte; síntesis orientativa, cláusula no verificada",
+    "url": "https://www.iso.org/"
+  },
+  {
+    "framework": "ISO/IEC 27034",
+    "id": "ISO/IEC 27034-5",
+    "title": "Estructura de controles ASC",
+    "objective": "Documentar controles y actividades de verificación",
+    "evidence": [
+      "Catálogo ASC",
+      "Criterios de verificación"
+    ],
+    "test": "Revisar trazabilidad de controles y evidencias",
+    "risk": "Controles no verificables",
+    "tags": "ASC verificación trazabilidad",
+    "source": "Serie ISO/IEC 27034, referencia a la parte; síntesis orientativa, cláusula no verificada",
+    "url": "https://www.iso.org/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática CM",
+    "title": "Gestión de configuración",
+    "objective": "Preservar integridad de versiones y líneas base",
+    "evidence": [
+      "Historial Git",
+      "Líneas base"
+    ],
+    "test": "Comparar cambios aprobados con versiones liberadas",
+    "risk": "Cambios no autorizados",
+    "tags": "gestión de configuración control de versiones gestión de cambios",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática RDM",
+    "title": "Requisitos",
+    "objective": "Mantener requisitos claros y trazables",
+    "evidence": [
+      "Matriz de requisitos",
+      "Criterios de aceptación"
+    ],
+    "test": "Muestrear requisitos hasta pruebas",
+    "risk": "Funciones sin validación",
+    "tags": "requisitos trazabilidad",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática VV",
+    "title": "Verificación y validación",
+    "objective": "Comprobar requisitos y uso previsto",
+    "evidence": [
+      "Planes de prueba",
+      "Resultados"
+    ],
+    "test": "Reejecutar una muestra de pruebas",
+    "risk": "Software defectuoso",
+    "tags": "verificación validación pruebas de seguridad",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática PQA",
+    "title": "Aseguramiento de calidad",
+    "objective": "Evaluar cumplimiento de procesos",
+    "evidence": [
+      "Registros de revisión",
+      "Hallazgos"
+    ],
+    "test": "Comparar entregables con criterios internos",
+    "risk": "Incumplimiento de procesos",
+    "tags": "calidad de software documentación",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática CAR",
+    "title": "Análisis causal",
+    "objective": "Identificar causas de defectos recurrentes",
+    "evidence": [
+      "Análisis de causa",
+      "Acciones correctivas"
+    ],
+    "test": "Revisar eficacia de acciones",
+    "risk": "Repetición de defectos",
+    "tags": "mejora continua madurez",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática MPM",
+    "title": "Medición del desempeño",
+    "objective": "Utilizar indicadores para mejorar procesos",
+    "evidence": [
+      "Definiciones de métricas",
+      "Series históricas"
+    ],
+    "test": "Recalcular indicadores seleccionados",
+    "risk": "Decisiones sin evidencia",
+    "tags": "métricas madurez",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  },
+  {
+    "framework": "CMMI",
+    "id": "Área temática RSK",
+    "title": "Gestión de riesgos",
+    "objective": "Identificar y tratar riesgos de desarrollo",
+    "evidence": [
+      "Registro de riesgos",
+      "Planes de tratamiento"
+    ],
+    "test": "Muestrear riesgos y responsables",
+    "risk": "Impactos no previstos",
+    "tags": "gestión de riesgos vulnerabilidades",
+    "source": "CMMI Institute; síntesis temática académica, práctica y versión no verificadas",
+    "url": "https://cmmiinstitute.com/"
+  }
+]

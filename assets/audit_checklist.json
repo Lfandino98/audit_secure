@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "AUD-001",
+    "stage": 0,
+    "title": "Alcance aprobado",
+    "evidence": "Documento de alcance",
+    "technique": "Comparar sistemas incluidos con la aprobación",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en alcance aprobado."
+  },
+  {
+    "id": "AUD-002",
+    "stage": 0,
+    "title": "Autorización formal de pruebas",
+    "evidence": "Permiso firmado",
+    "technique": "Confirmar vigencia y límites con el responsable",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en autorización formal de pruebas."
+  },
+  {
+    "id": "AUD-003",
+    "stage": 0,
+    "title": "Objetivos definidos",
+    "evidence": "Plan de auditoría",
+    "technique": "Contrastar objetivos con riesgos del sistema",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en objetivos definidos."
+  },
+  {
+    "id": "AUD-004",
+    "stage": 0,
+    "title": "Responsables identificados",
+    "evidence": "Matriz de responsables",
+    "technique": "Confirmar responsables y contactos",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en responsables identificados."
+  },
+  {
+    "id": "AUD-005",
+    "stage": 0,
+    "title": "Criterios de evaluación acordados",
+    "evidence": "Lista de criterios",
+    "technique": "Revisar versiones y aplicabilidad",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en criterios de evaluación acordados."
+  },
+  {
+    "id": "AUD-006",
+    "stage": 0,
+    "title": "Ambientes autorizados",
+    "evidence": "Inventario de ambientes",
+    "technique": "Confirmar separación de producción y pruebas",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en ambientes autorizados."
+  },
+  {
+    "id": "AUD-007",
+    "stage": 0,
+    "title": "Ventana de trabajo acordada",
+    "evidence": "Cronograma",
+    "technique": "Validar horarios y restricciones",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en ventana de trabajo acordada."
+  },
+  {
+    "id": "AUD-008",
+    "stage": 0,
+    "title": "Protección de evidencias",
+    "evidence": "Protocolo de custodia",
+    "technique": "Revisar acceso y retención",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en protección de evidencias."
+  },
+  {
+    "id": "AUD-009",
+    "stage": 0,
+    "title": "Plan de contingencia",
+    "evidence": "Procedimiento de escalamiento",
+    "technique": "Confirmar contacto y condiciones de suspensión",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en plan de contingencia."
+  },
+  {
+    "id": "AUD-010",
+    "stage": 0,
+    "title": "Recursos de auditoría disponibles",
+    "evidence": "Plan de recursos",
+    "technique": "Verificar accesos y herramientas autorizadas",
+    "weight": 1,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en recursos de auditoría disponibles."
+  },
+  {
+    "id": "AUD-011",
+    "stage": 1,
+    "title": "Inventario de aplicaciones",
+    "evidence": "Listado de aplicaciones",
+    "technique": "Contrastar con alcance",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en inventario de aplicaciones."
+  },
+  {
+    "id": "AUD-012",
+    "stage": 1,
+    "title": "Arquitectura documentada",
+    "evidence": "Diagramas de componentes",
+    "technique": "Comparar diagramas con despliegue",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en arquitectura documentada."
+  },
+  {
+    "id": "AUD-013",
+    "stage": 1,
+    "title": "Flujos de datos identificados",
+    "evidence": "Diagrama de flujos",
+    "technique": "Identificar fronteras de confianza",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en flujos de datos identificados."
+  },
+  {
+    "id": "AUD-014",
+    "stage": 1,
+    "title": "Datos sensibles clasificados",
+    "evidence": "Inventario de datos",
+    "technique": "Revisar clasificación y propietarios",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en datos sensibles clasificados."
+  },
+  {
+    "id": "AUD-015",
+    "stage": 1,
+    "title": "Tecnologías identificadas",
+    "evidence": "Inventario de versiones",
+    "technique": "Contrastar con manifiestos",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en tecnologías identificadas."
+  },
+  {
+    "id": "AUD-016",
+    "stage": 1,
+    "title": "Dependencias inventariadas",
+    "evidence": "SBOM o manifiestos",
+    "technique": "Revisar cobertura de componentes",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en dependencias inventariadas."
+  },
+  {
+    "id": "AUD-017",
+    "stage": 1,
+    "title": "Interfaces externas registradas",
+    "evidence": "Catálogo de API",
+    "technique": "Comparar con rutas autorizadas",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en interfaces externas registradas."
+  },
+  {
+    "id": "AUD-018",
+    "stage": 1,
+    "title": "Roles de usuario documentados",
+    "evidence": "Matriz de roles",
+    "technique": "Contrastar con configuración",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en roles de usuario documentados."
+  },
+  {
+    "id": "AUD-019",
+    "stage": 1,
+    "title": "Servicios de identidad identificados",
+    "evidence": "Diagrama de identidad",
+    "technique": "Revisar integración y responsables",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en servicios de identidad identificados."
+  },
+  {
+    "id": "AUD-020",
+    "stage": 1,
+    "title": "Entornos diferenciados",
+    "evidence": "Inventario de entornos",
+    "technique": "Verificar segregación",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en entornos diferenciados."
+  },
+  {
+    "id": "AUD-021",
+    "stage": 1,
+    "title": "Repositorios identificados",
+    "evidence": "Listado de repositorios",
+    "technique": "Confirmar propietarios y ramas",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en repositorios identificados."
+  },
+  {
+    "id": "AUD-022",
+    "stage": 1,
+    "title": "Infraestructura documentada",
+    "evidence": "Inventario de servicios",
+    "technique": "Contrastar con configuración",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en infraestructura documentada."
+  },
+  {
+    "id": "AUD-023",
+    "stage": 1,
+    "title": "Políticas de seguridad disponibles",
+    "evidence": "Políticas vigentes",
+    "technique": "Revisar aprobación y fechas",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en políticas de seguridad disponibles."
+  },
+  {
+    "id": "AUD-024",
+    "stage": 1,
+    "title": "Incidentes previos recopilados",
+    "evidence": "Registro de incidentes",
+    "technique": "Identificar patrones y pendientes",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en incidentes previos recopilados."
+  },
+  {
+    "id": "AUD-025",
+    "stage": 1,
+    "title": "Cambios recientes identificados",
+    "evidence": "Historial de versiones",
+    "technique": "Seleccionar cambios relevantes",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en cambios recientes identificados."
+  },
+  {
+    "id": "AUD-026",
+    "stage": 2,
+    "title": "Credenciales cifradas",
+    "evidence": "Configuración TLS; Captura de tráfico de prueba",
+    "technique": "Inspeccionar el canal de autenticación",
+    "weight": 4,
+    "ref": "OTG-AUTHN-001",
+    "risk": "Interceptación de contraseñas"
+  },
+  {
+    "id": "AUD-027",
+    "stage": 2,
+    "title": "Credenciales por defecto",
+    "evidence": "Inventario de cuentas; Registro de cambio inicial",
+    "technique": "Revisar configuración y cuentas de prueba",
+    "weight": 4,
+    "ref": "OTG-AUTHN-002",
+    "risk": "Acceso no autorizado"
+  },
+  {
+    "id": "AUD-028",
+    "stage": 2,
+    "title": "Limitación de intentos",
+    "evidence": "Política de bloqueo; Logs de intentos",
+    "technique": "Verificar límites con cuentas de prueba",
+    "weight": 3,
+    "ref": "OTG-AUTHN-003",
+    "risk": "Fuerza bruta"
+  },
+  {
+    "id": "AUD-029",
+    "stage": 2,
+    "title": "Política de contraseñas",
+    "evidence": "Política vigente; Configuración de identidad",
+    "technique": "Comparar parámetros con política aprobada",
+    "weight": 3,
+    "ref": "OTG-AUTHN-007",
+    "risk": "Suplantación"
+  },
+  {
+    "id": "AUD-030",
+    "stage": 2,
+    "title": "Restablecimiento de contraseña",
+    "evidence": "Flujo de recuperación; Registros de tokens",
+    "technique": "Revisar expiración y uso único de tokens de prueba",
+    "weight": 3,
+    "ref": "OTG-AUTHN-009",
+    "risk": "Toma de cuentas"
+  },
+  {
+    "id": "AUD-031",
+    "stage": 2,
+    "title": "Autorización de recursos",
+    "evidence": "Matriz de roles; Reglas de acceso",
+    "technique": "Comparar accesos de cuentas de prueba con la matriz",
+    "weight": 4,
+    "ref": "OTG-AUTHZ-002",
+    "risk": "Exposición de recursos"
+  },
+  {
+    "id": "AUD-032",
+    "stage": 2,
+    "title": "Escalamiento de privilegios",
+    "evidence": "Roles; Registros de cambios",
+    "technique": "Verificar separación de permisos con cuentas de prueba",
+    "weight": 4,
+    "ref": "OTG-AUTHZ-003",
+    "risk": "Control indebido de funciones"
+  },
+  {
+    "id": "AUD-033",
+    "stage": 2,
+    "title": "Referencias directas a objetos",
+    "evidence": "Reglas de acceso; Pruebas de API",
+    "technique": "Revisar controles de propiedad con objetos de prueba",
+    "weight": 3,
+    "ref": "OTG-AUTHZ-004",
+    "risk": "Fuga de datos entre usuarios"
+  },
+  {
+    "id": "AUD-034",
+    "stage": 2,
+    "title": "Atributos de cookies",
+    "evidence": "Cabeceras HTTP; Configuración de cookies",
+    "technique": "Inspeccionar atributos Secure y HttpOnly",
+    "weight": 3,
+    "ref": "OTG-SESS-002",
+    "risk": "Robo de sesión"
+  },
+  {
+    "id": "AUD-035",
+    "stage": 2,
+    "title": "Fijación de sesión",
+    "evidence": "Diseño de sesiones; Registros de prueba",
+    "technique": "Comparar identificadores antes y después del acceso",
+    "weight": 3,
+    "ref": "OTG-SESS-003",
+    "risk": "Secuestro de sesión"
+  },
+  {
+    "id": "AUD-036",
+    "stage": 2,
+    "title": "Protección CSRF",
+    "evidence": "Configuración CSRF; Pruebas de formularios",
+    "technique": "Revisar protección de operaciones sensibles",
+    "weight": 3,
+    "ref": "OTG-SESS-005",
+    "risk": "Operaciones no consentidas"
+  },
+  {
+    "id": "AUD-037",
+    "stage": 2,
+    "title": "Cierre de sesión",
+    "evidence": "Flujo de logout; Pruebas de invalidación",
+    "technique": "Comprobar invalidación de sesión de prueba",
+    "weight": 3,
+    "ref": "OTG-SESS-006",
+    "risk": "Reutilización de sesión"
+  },
+  {
+    "id": "AUD-038",
+    "stage": 2,
+    "title": "Caducidad de sesión",
+    "evidence": "Política de expiración; Configuración",
+    "technique": "Medir caducidad de una sesión de prueba",
+    "weight": 3,
+    "ref": "OTG-SESS-007",
+    "risk": "Uso de sesiones abandonadas"
+  },
+  {
+    "id": "AUD-039",
+    "stage": 2,
+    "title": "XSS reflejado",
+    "evidence": "Plantillas; Pruebas de codificación",
+    "technique": "Inspeccionar codificación contextual de salida",
+    "weight": 3,
+    "ref": "OTG-INPVAL-001",
+    "risk": "Ejecución de scripts en navegador"
+  },
+  {
+    "id": "AUD-040",
+    "stage": 2,
+    "title": "XSS almacenado",
+    "evidence": "Código de renderizado; Pruebas de contenido",
+    "technique": "Revisar tratamiento de datos almacenados",
+    "weight": 3,
+    "ref": "OTG-INPVAL-002",
+    "risk": "Compromiso de usuarios"
+  },
+  {
+    "id": "AUD-041",
+    "stage": 2,
+    "title": "Inyección SQL",
+    "evidence": "Consultas parametrizadas; Resultados SAST",
+    "technique": "Inspeccionar acceso a datos y pruebas autorizadas",
+    "weight": 4,
+    "ref": "OTG-INPVAL-005",
+    "risk": "Lectura o alteración indebida de datos"
+  },
+  {
+    "id": "AUD-042",
+    "stage": 2,
+    "title": "Inyección XML",
+    "evidence": "Configuración del parser; Casos de prueba",
+    "technique": "Revisar opciones del analizador y validación",
+    "weight": 4,
+    "ref": "OTG-INPVAL-008",
+    "risk": "Manipulación de datos XML"
+  },
+  {
+    "id": "AUD-043",
+    "stage": 2,
+    "title": "Inyección de comandos",
+    "evidence": "Código de ejecución; Pruebas unitarias",
+    "technique": "Inspeccionar llamadas al sistema y argumentos",
+    "weight": 4,
+    "ref": "OTG-INPVAL-013",
+    "risk": "Ejecución no autorizada"
+  },
+  {
+    "id": "AUD-044",
+    "stage": 2,
+    "title": "Mensajes de error",
+    "evidence": "Respuestas de error; Configuración de logs",
+    "technique": "Revisar errores controlados de prueba",
+    "weight": 3,
+    "ref": "OTG-ERR-001",
+    "risk": "Divulgación de información"
+  },
+  {
+    "id": "AUD-045",
+    "stage": 2,
+    "title": "Trazas de pila",
+    "evidence": "Configuración de producción; Ejemplos de error",
+    "technique": "Inspeccionar respuestas y registros internos",
+    "weight": 3,
+    "ref": "OTG-ERR-002",
+    "risk": "Exposición de arquitectura"
+  },
+  {
+    "id": "AUD-046",
+    "stage": 2,
+    "title": "Seguridad TLS",
+    "evidence": "Configuración TLS; Certificados",
+    "technique": "Revisar protocolos y cifrados contra política vigente",
+    "weight": 3,
+    "ref": "OTG-CRYPST-001",
+    "risk": "Interceptación de tráfico"
+  },
+  {
+    "id": "AUD-047",
+    "stage": 2,
+    "title": "Datos sensibles en tránsito",
+    "evidence": "Diagrama de flujos; Configuración de transporte",
+    "technique": "Inspeccionar canales que transportan datos sensibles",
+    "weight": 3,
+    "ref": "OTG-CRYPST-003",
+    "risk": "Divulgación de información"
+  },
+  {
+    "id": "AUD-048",
+    "stage": 2,
+    "title": "Configuración de plataforma",
+    "evidence": "Configuración base; Inventario de versiones",
+    "technique": "Comparar configuración con línea base aprobada",
+    "weight": 3,
+    "ref": "OTG-CONFIG-002",
+    "risk": "Exposición de servicios inseguros"
+  },
+  {
+    "id": "AUD-049",
+    "stage": 2,
+    "title": "Archivos de respaldo expuestos",
+    "evidence": "Inventario de respaldos; Permisos",
+    "technique": "Inspeccionar ubicación y acceso a respaldos",
+    "weight": 3,
+    "ref": "OTG-CONFIG-004",
+    "risk": "Fuga de código o secretos"
+  },
+  {
+    "id": "AUD-050",
+    "stage": 2,
+    "title": "HSTS",
+    "evidence": "Cabeceras HTTPS; Configuración web",
+    "technique": "Inspeccionar política HSTS",
+    "weight": 3,
+    "ref": "OTG-CONFIG-007",
+    "risk": "Degradación de transporte"
+  },
+  {
+    "id": "AUD-051",
+    "stage": 2,
+    "title": "Definición de roles",
+    "evidence": "Matriz de roles; Perfiles",
+    "technique": "Comparar permisos con funciones autorizadas",
+    "weight": 3,
+    "ref": "OTG-IDENT-001",
+    "risk": "Privilegios excesivos"
+  },
+  {
+    "id": "AUD-052",
+    "stage": 2,
+    "title": "Aprovisionamiento de cuentas",
+    "evidence": "Solicitudes aprobadas; Inventario de cuentas",
+    "technique": "Muestrear altas y bajas contra autorizaciones",
+    "weight": 3,
+    "ref": "OTG-IDENT-003",
+    "risk": "Cuentas huérfanas"
+  },
+  {
+    "id": "AUD-053",
+    "stage": 2,
+    "title": "Arquitectura de aplicaciones",
+    "evidence": "Diagramas; Inventario de interfaces",
+    "technique": "Contrastar arquitectura documentada con despliegue",
+    "weight": 3,
+    "ref": "OTG-INFO-010",
+    "risk": "Superficies de riesgo desconocidas"
+  },
+  {
+    "id": "AUD-054",
+    "stage": 2,
+    "title": "Validación de reglas de negocio",
+    "evidence": "Reglas de negocio; Casos de prueba",
+    "technique": "Reejecutar casos válidos e inválidos autorizados",
+    "weight": 3,
+    "ref": "OTG-BUSLOGIC-001",
+    "risk": "Fraude o inconsistencias"
+  },
+  {
+    "id": "AUD-055",
+    "stage": 2,
+    "title": "Integridad de datos",
+    "evidence": "Reglas de integridad; Logs",
+    "technique": "Contrastar cambios con reglas aprobadas",
+    "weight": 3,
+    "ref": "OTG-BUSLOGIC-003",
+    "risk": "Corrupción de información"
+  },
+  {
+    "id": "AUD-056",
+    "stage": 2,
+    "title": "Tipos de archivos permitidos",
+    "evidence": "Política de carga; Validaciones",
+    "technique": "Revisar pruebas con archivos benignos de distintos tipos",
+    "weight": 3,
+    "ref": "OTG-BUSLOGIC-008",
+    "risk": "Carga de contenido inseguro"
+  },
+  {
+    "id": "AUD-057",
+    "stage": 2,
+    "title": "CORS",
+    "evidence": "Configuración CORS; Inventario de orígenes",
+    "technique": "Comparar orígenes permitidos con necesidades aprobadas",
+    "weight": 3,
+    "ref": "OTG-CLIENT-007",
+    "risk": "Lectura indebida entre orígenes"
+  },
+  {
+    "id": "AUD-058",
+    "stage": 2,
+    "title": "Clickjacking",
+    "evidence": "Cabeceras CSP; Configuración web",
+    "technique": "Inspeccionar restricciones de marcos",
+    "weight": 3,
+    "ref": "OTG-CLIENT-009",
+    "risk": "Acciones involuntarias"
+  },
+  {
+    "id": "AUD-059",
+    "stage": 2,
+    "title": "Almacenamiento local",
+    "evidence": "Diseño de almacenamiento; Inventario de datos",
+    "technique": "Inspeccionar almacenamiento de una sesión de prueba",
+    "weight": 3,
+    "ref": "OTG-CLIENT-012",
+    "risk": "Exposición local de información"
+  },
+  {
+    "id": "AUD-060",
+    "stage": 2,
+    "title": "Autenticación multifactor",
+    "evidence": "Configuración MFA",
+    "technique": "Verificar cobertura de cuentas privilegiadas",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en autenticación multifactor."
+  },
+  {
+    "id": "AUD-061",
+    "stage": 2,
+    "title": "Revocación de cuentas",
+    "evidence": "Registro de bajas",
+    "technique": "Comparar bajas con cuentas activas",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en revocación de cuentas."
+  },
+  {
+    "id": "AUD-062",
+    "stage": 2,
+    "title": "Secretos fuera del código",
+    "evidence": "Configuración de secretos",
+    "technique": "Inspeccionar repositorios autorizados sin copiar secretos",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en secretos fuera del código."
+  },
+  {
+    "id": "AUD-063",
+    "stage": 2,
+    "title": "Rotación de claves",
+    "evidence": "Política y registros",
+    "technique": "Verificar fechas de rotación",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en rotación de claves."
+  },
+  {
+    "id": "AUD-064",
+    "stage": 2,
+    "title": "Cifrado en reposo",
+    "evidence": "Configuración de almacenamiento",
+    "technique": "Comprobar protección de datos clasificados",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en cifrado en reposo."
+  },
+  {
+    "id": "AUD-065",
+    "stage": 2,
+    "title": "Validación de API",
+    "evidence": "Esquemas y pruebas",
+    "technique": "Revisar validación del lado servidor",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en validación de api."
+  },
+  {
+    "id": "AUD-066",
+    "stage": 2,
+    "title": "Límites de consumo API",
+    "evidence": "Configuración de cuotas",
+    "technique": "Revisar límites por identidad",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en límites de consumo api."
+  },
+  {
+    "id": "AUD-067",
+    "stage": 2,
+    "title": "Registro de accesos",
+    "evidence": "Muestras anonimizadas de logs",
+    "technique": "Verificar eventos y marcas temporales",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en registro de accesos."
+  },
+  {
+    "id": "AUD-068",
+    "stage": 2,
+    "title": "Protección de logs",
+    "evidence": "Permisos y retención",
+    "technique": "Revisar acceso y alteración",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en protección de logs."
+  },
+  {
+    "id": "AUD-069",
+    "stage": 2,
+    "title": "Alertas de seguridad",
+    "evidence": "Reglas de alertas",
+    "technique": "Comprobar escalamiento mediante prueba autorizada",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en alertas de seguridad."
+  },
+  {
+    "id": "AUD-070",
+    "stage": 2,
+    "title": "Dependencias vulnerables",
+    "evidence": "Informe SCA",
+    "technique": "Revisar hallazgos y versiones",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en dependencias vulnerables."
+  },
+  {
+    "id": "AUD-071",
+    "stage": 2,
+    "title": "Permisos de servicios",
+    "evidence": "Matriz de permisos",
+    "technique": "Comparar con mínimo privilegio",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en permisos de servicios."
+  },
+  {
+    "id": "AUD-072",
+    "stage": 2,
+    "title": "Separación de clientes",
+    "evidence": "Diseño de aislamiento",
+    "technique": "Verificar controles con cuentas de prueba",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en separación de clientes."
+  },
+  {
+    "id": "AUD-073",
+    "stage": 2,
+    "title": "Protección de respaldos",
+    "evidence": "Configuración de copias",
+    "technique": "Revisar cifrado y permisos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en protección de respaldos."
+  },
+  {
+    "id": "AUD-074",
+    "stage": 2,
+    "title": "Restauración comprobada",
+    "evidence": "Acta de restauración",
+    "technique": "Revisar prueba y tiempos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en restauración comprobada."
+  },
+  {
+    "id": "AUD-075",
+    "stage": 2,
+    "title": "Retención de datos",
+    "evidence": "Política y configuración",
+    "technique": "Comparar plazos con requisitos",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en retención de datos."
+  },
+  {
+    "id": "AUD-076",
+    "stage": 3,
+    "title": "Seguridad durante el desarrollo",
+    "evidence": "Plan SDLC; Registros de revisión",
+    "technique": "Muestrear entregables por fase",
+    "weight": 3,
+    "ref": "Guía v4 · SDLC",
+    "risk": "Detección tardía de defectos"
+  },
+  {
+    "id": "AUD-077",
+    "stage": 3,
+    "title": "Modelado de amenazas",
+    "evidence": "Modelo de amenazas; Diagramas",
+    "technique": "Revisar cobertura de activos y mitigaciones",
+    "weight": 3,
+    "ref": "Guía v4 · THREAT",
+    "risk": "Diseño vulnerable"
+  },
+  {
+    "id": "AUD-078",
+    "stage": 3,
+    "title": "Revisión de código",
+    "evidence": "Pull requests; Resultados de revisión",
+    "technique": "Muestrear revisiones y correcciones",
+    "weight": 3,
+    "ref": "Guía v4 · CODE",
+    "risk": "Vulnerabilidades en producción"
+  },
+  {
+    "id": "AUD-079",
+    "stage": 3,
+    "title": "Métricas de seguridad",
+    "evidence": "Indicadores; Historial de hallazgos",
+    "technique": "Recalcular indicadores de una muestra",
+    "weight": 3,
+    "ref": "Guía v4 · METRICS",
+    "risk": "Riesgos sin seguimiento"
+  },
+  {
+    "id": "AUD-080",
+    "stage": 3,
+    "title": "Conceptos de seguridad de aplicaciones",
+    "evidence": "Inventario de aplicaciones; Criterios de seguridad",
+    "technique": "Revisar alcance y responsabilidades",
+    "weight": 3,
+    "ref": "ISO/IEC 27034-1",
+    "risk": "Controles inconsistentes"
+  },
+  {
+    "id": "AUD-081",
+    "stage": 3,
+    "title": "Marco normativo organizacional ONF",
+    "evidence": "Políticas; Catálogo de controles",
+    "technique": "Contrastar proyectos con políticas internas",
+    "weight": 3,
+    "ref": "ISO/IEC 27034-2",
+    "risk": "Aplicación desigual de controles"
+  },
+  {
+    "id": "AUD-082",
+    "stage": 3,
+    "title": "Proceso de gestión de seguridad ASMP",
+    "evidence": "Plan de seguridad; Evaluación de riesgos",
+    "technique": "Muestrear actividades de seguridad por fase",
+    "weight": 3,
+    "ref": "ISO/IEC 27034-3",
+    "risk": "Riesgos sin tratamiento"
+  },
+  {
+    "id": "AUD-083",
+    "stage": 3,
+    "title": "Estructura de controles ASC",
+    "evidence": "Catálogo ASC; Criterios de verificación",
+    "technique": "Revisar trazabilidad de controles y evidencias",
+    "weight": 3,
+    "ref": "ISO/IEC 27034-5",
+    "risk": "Controles no verificables"
+  },
+  {
+    "id": "AUD-084",
+    "stage": 3,
+    "title": "Gestión de configuración",
+    "evidence": "Historial Git; Líneas base",
+    "technique": "Comparar cambios aprobados con versiones liberadas",
+    "weight": 3,
+    "ref": "Área temática CM",
+    "risk": "Cambios no autorizados"
+  },
+  {
+    "id": "AUD-085",
+    "stage": 3,
+    "title": "Requisitos",
+    "evidence": "Matriz de requisitos; Criterios de aceptación",
+    "technique": "Muestrear requisitos hasta pruebas",
+    "weight": 3,
+    "ref": "Área temática RDM",
+    "risk": "Funciones sin validación"
+  },
+  {
+    "id": "AUD-086",
+    "stage": 3,
+    "title": "Verificación y validación",
+    "evidence": "Planes de prueba; Resultados",
+    "technique": "Reejecutar una muestra de pruebas",
+    "weight": 3,
+    "ref": "Área temática VV",
+    "risk": "Software defectuoso"
+  },
+  {
+    "id": "AUD-087",
+    "stage": 3,
+    "title": "Aseguramiento de calidad",
+    "evidence": "Registros de revisión; Hallazgos",
+    "technique": "Comparar entregables con criterios internos",
+    "weight": 3,
+    "ref": "Área temática PQA",
+    "risk": "Incumplimiento de procesos"
+  },
+  {
+    "id": "AUD-088",
+    "stage": 3,
+    "title": "Análisis causal",
+    "evidence": "Análisis de causa; Acciones correctivas",
+    "technique": "Revisar eficacia de acciones",
+    "weight": 3,
+    "ref": "Área temática CAR",
+    "risk": "Repetición de defectos"
+  },
+  {
+    "id": "AUD-089",
+    "stage": 3,
+    "title": "Medición del desempeño",
+    "evidence": "Definiciones de métricas; Series históricas",
+    "technique": "Recalcular indicadores seleccionados",
+    "weight": 3,
+    "ref": "Área temática MPM",
+    "risk": "Decisiones sin evidencia"
+  },
+  {
+    "id": "AUD-090",
+    "stage": 3,
+    "title": "Gestión de riesgos",
+    "evidence": "Registro de riesgos; Planes de tratamiento",
+    "technique": "Muestrear riesgos y responsables",
+    "weight": 3,
+    "ref": "Área temática RSK",
+    "risk": "Impactos no previstos"
+  },
+  {
+    "id": "AUD-091",
+    "stage": 3,
+    "title": "Revisión por pares",
+    "evidence": "Pull requests aprobadas",
+    "technique": "Muestrear cambios y aprobaciones",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en revisión por pares."
+  },
+  {
+    "id": "AUD-092",
+    "stage": 3,
+    "title": "Protección de ramas",
+    "evidence": "Configuración del repositorio",
+    "technique": "Verificar restricciones de cambios",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en protección de ramas."
+  },
+  {
+    "id": "AUD-093",
+    "stage": 3,
+    "title": "Pruebas automatizadas de seguridad",
+    "evidence": "Resultados de pipeline",
+    "technique": "Revisar cobertura y fallos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en pruebas automatizadas de seguridad."
+  },
+  {
+    "id": "AUD-094",
+    "stage": 3,
+    "title": "Análisis estático",
+    "evidence": "Informe SAST",
+    "technique": "Revisar tratamiento de hallazgos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en análisis estático."
+  },
+  {
+    "id": "AUD-095",
+    "stage": 3,
+    "title": "Análisis dinámico autorizado",
+    "evidence": "Informe DAST",
+    "technique": "Confirmar alcance y seguimiento",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en análisis dinámico autorizado."
+  },
+  {
+    "id": "AUD-096",
+    "stage": 3,
+    "title": "Análisis de componentes",
+    "evidence": "Informe SCA",
+    "technique": "Revisar dependencias y excepciones",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en análisis de componentes."
+  },
+  {
+    "id": "AUD-097",
+    "stage": 3,
+    "title": "Criterios de liberación",
+    "evidence": "Política de despliegue",
+    "technique": "Verificar puertas de aprobación",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en criterios de liberación."
+  },
+  {
+    "id": "AUD-098",
+    "stage": 3,
+    "title": "Separación de funciones",
+    "evidence": "Matriz de permisos CI/CD",
+    "technique": "Comprobar aprobación independiente",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en separación de funciones."
+  },
+  {
+    "id": "AUD-099",
+    "stage": 3,
+    "title": "Formación en desarrollo seguro",
+    "evidence": "Registros de formación",
+    "technique": "Verificar cobertura del equipo",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en formación en desarrollo seguro."
+  },
+  {
+    "id": "AUD-100",
+    "stage": 3,
+    "title": "Gestión de excepciones",
+    "evidence": "Registro de excepciones",
+    "technique": "Revisar responsables y vencimientos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en gestión de excepciones."
+  },
+  {
+    "id": "AUD-101",
+    "stage": 4,
+    "title": "Amenazas identificadas",
+    "evidence": "Modelo de amenazas",
+    "technique": "Contrastar amenazas con activos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en amenazas identificadas."
+  },
+  {
+    "id": "AUD-102",
+    "stage": 4,
+    "title": "Impacto evaluado",
+    "evidence": "Matriz de impacto",
+    "technique": "Revisar consecuencias por activo",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en impacto evaluado."
+  },
+  {
+    "id": "AUD-103",
+    "stage": 4,
+    "title": "Probabilidad estimada",
+    "evidence": "Matriz de riesgos",
+    "technique": "Revisar supuestos y evidencias",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en probabilidad estimada."
+  },
+  {
+    "id": "AUD-104",
+    "stage": 4,
+    "title": "Riesgos priorizados",
+    "evidence": "Registro de riesgos",
+    "technique": "Comparar prioridad con impacto y probabilidad",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en riesgos priorizados."
+  },
+  {
+    "id": "AUD-105",
+    "stage": 4,
+    "title": "Hallazgos críticos escalados",
+    "evidence": "Registro de notificación",
+    "technique": "Confirmar comunicación oportuna",
+    "weight": 4,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en hallazgos críticos escalados."
+  },
+  {
+    "id": "AUD-106",
+    "stage": 4,
+    "title": "Controles compensatorios evaluados",
+    "evidence": "Evidencias de mitigación",
+    "technique": "Verificar efectividad",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en controles compensatorios evaluados."
+  },
+  {
+    "id": "AUD-107",
+    "stage": 4,
+    "title": "Riesgo residual documentado",
+    "evidence": "Registro residual",
+    "technique": "Comparar antes y después de mitigación",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en riesgo residual documentado."
+  },
+  {
+    "id": "AUD-108",
+    "stage": 4,
+    "title": "Propietarios de riesgos asignados",
+    "evidence": "Matriz de responsables",
+    "technique": "Confirmar aceptación de responsabilidad",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en propietarios de riesgos asignados."
+  },
+  {
+    "id": "AUD-109",
+    "stage": 4,
+    "title": "Tratamiento de riesgos definido",
+    "evidence": "Plan de tratamiento",
+    "technique": "Revisar acciones y fechas",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en tratamiento de riesgos definido."
+  },
+  {
+    "id": "AUD-110",
+    "stage": 4,
+    "title": "Aceptación formal de riesgos",
+    "evidence": "Actas de aceptación",
+    "technique": "Verificar autoridad y vigencia",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en aceptación formal de riesgos."
+  },
+  {
+    "id": "AUD-111",
+    "stage": 5,
+    "title": "Evidencias trazables",
+    "evidence": "Índice de evidencias",
+    "technique": "Relacionar evidencias con controles",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en evidencias trazables."
+  },
+  {
+    "id": "AUD-112",
+    "stage": 5,
+    "title": "Hallazgos reproducibles",
+    "evidence": "Registro de hallazgos",
+    "technique": "Revisar condiciones y resultados",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en hallazgos reproducibles."
+  },
+  {
+    "id": "AUD-113",
+    "stage": 5,
+    "title": "Limitaciones documentadas",
+    "evidence": "Informe de alcance",
+    "technique": "Confirmar exclusiones y pendientes",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en limitaciones documentadas."
+  },
+  {
+    "id": "AUD-114",
+    "stage": 5,
+    "title": "Recomendaciones concretas",
+    "evidence": "Plan de acciones",
+    "technique": "Verificar relación con hallazgos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en recomendaciones concretas."
+  },
+  {
+    "id": "AUD-115",
+    "stage": 5,
+    "title": "Responsables de corrección",
+    "evidence": "Matriz de acciones",
+    "technique": "Confirmar asignaciones",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en responsables de corrección."
+  },
+  {
+    "id": "AUD-116",
+    "stage": 5,
+    "title": "Fechas de corrección",
+    "evidence": "Cronograma de remediación",
+    "technique": "Revisar plazos por criticidad",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en fechas de corrección."
+  },
+  {
+    "id": "AUD-117",
+    "stage": 5,
+    "title": "Resultados comunicados",
+    "evidence": "Acta de presentación",
+    "technique": "Confirmar recepción",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en resultados comunicados."
+  },
+  {
+    "id": "AUD-118",
+    "stage": 5,
+    "title": "Revisión de calidad del informe",
+    "evidence": "Registro de revisión",
+    "technique": "Verificar consistencia y evidencias",
+    "weight": 2,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en revisión de calidad del informe."
+  },
+  {
+    "id": "AUD-119",
+    "stage": 5,
+    "title": "Plan de seguimiento",
+    "evidence": "Calendario de verificación",
+    "technique": "Confirmar reevaluación de hallazgos",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en plan de seguimiento."
+  },
+  {
+    "id": "AUD-120",
+    "stage": 5,
+    "title": "Custodia final de evidencias",
+    "evidence": "Registro de cierre",
+    "technique": "Verificar acceso y retención",
+    "weight": 3,
+    "ref": "",
+    "risk": "El incumplimiento reduce la confianza en custodia final de evidencias."
+  }
+]
