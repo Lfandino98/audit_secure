@@ -12,7 +12,21 @@ Descarga directa del instalador para Android (.apk).
 
 49 fichas de consulta · 45 palabras clave · 120 controles · 6 etapas
 
+---
 </div>
+
+## Equipo de desarrollo
+
+- CABALLERO, BRAYAN STIVEN
+- FANDIÑO CHARRIS, LEONARDO FABIO
+- JAIMES, SNEYDER JOSUE
+- TRILLOS ARIZA, DARVIS
+
+**Institución:** Corporación Universitaria Empresarial de Salamanca (UniSalamanca)  
+**Programa:** Ingeniería de Sistemas de Información  
+**Asignatura:** Auditoría de Sistemas  
+**Año:** 2026
+---
 
 ## Descripción
 
@@ -143,20 +157,6 @@ Los datos se guardan en el dispositivo o navegador utilizado, sin sincronizació
 - [CMMI Institute](https://cmmiinstitute.com/)
 
 Las fichas basadas en OWASP Testing Guide v4.0 (2014) son adaptaciones académicas en español. © OWASP Foundation, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Las referencias ISO y CMMI son síntesis orientativas, no reproducciones oficiales. La licencia del código propio queda por definir por sus autores.
-
-## Equipo de desarrollo
-
-- CABALLERO, BRAYAN STIVEN
-- FANDIÑO CHARRIS, LEONARDO FABIO
-- JAIMES, SNEYDER JOSUE
-- TRILLOS ARIZA, DARVIS
-
-
-
-**Institución:** Corporación Universitaria Empresarial de Salamanca (UniSalamanca)  
-**Programa:** Ingeniería de Sistemas de Información  
-**Asignatura:** Auditoría de Sistemas  
-**Año:** 2026
 
 ---
 <div align="center">
